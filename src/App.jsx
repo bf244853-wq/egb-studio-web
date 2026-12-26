@@ -15,7 +15,7 @@ export default function App() {
       isLive: true,
       media: {
         type: "image",
-        src: "/tiny-haul-hero.png",
+        src: "./tiny-haul-hero.png",
         caption: "SECTOR 7G // LIVE RIG RENDER"
       }
     },
