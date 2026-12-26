@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>TINY HAUL - Sector 7G Extraction Rig</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Teko:wght@600;700&display=swap" rel="stylesheet">
-  <style>*{box-sizing:border-box;-webkit-user-select:none;user-select:none;margin:0;padding:0}body,html{color:#e5e7eb;background-color:#101216;width:100%;height:100%;font-family:Share Tech Mono,monospace;overflow:hidden}#canvas-container{z-index:1;width:100%;height:100%;position:absolute;top:0;left:0}#ui-layer{z-index:10;pointer-events:none;flex-direction:column;justify-content:space-between;width:100%;height:100%;padding:20px;display:flex;position:absolute;top:0;left:0}.interactive{pointer-events:auto}.header-bar{background:linear-gradient(#101216f2 0%,#10121600 100%);border-bottom:2px solid #2b303a;justify-content:space-between;align-items:flex-start;padding-bottom:12px;display:flex}.brand{flex-direction:column;display:flex}.brand-title{letter-spacing:3px;color:#f50;text-transform:uppercase;text-shadow:0 0 10px #f506;font-family:Teko,sans-serif;font-size:38px;line-height:1}.brand-sub{letter-spacing:2px;color:#9ca3af;text-transform:uppercase;font-size:11px}.stats-group{gap:24px;display:flex}.stat-card{background:#2b303ab3;border:1px solid #3d4452;border-left:4px solid #f50;flex-direction:column;min-width:120px;padding:6px 14px;display:flex}.stat-label{text-transform:uppercase;letter-spacing:1.5px;color:#9ca3af;font-size:10px}.stat-val{color:#e5e7eb;font-size:20px;font-weight:700}.stat-val.highlight{color:#f50;text-shadow:0 0 8px #f506}#warning-banner{color:#f50;letter-spacing:3px;text-transform:uppercase;background:#ff550026;border:2px solid #f50;padding:10px 24px;font-size:16px;font-weight:700;animation:1s infinite alternate pulseAlert;display:none;position:absolute;top:90px;left:50%;transform:translate(-50%);box-shadow:0 0 20px #f506}@keyframes pulseAlert{0%{opacity:.6;transform:translate(-50%)scale(.98)}to{opacity:1;transform:translate(-50%)scale(1.02)}}.footer-bar{background:linear-gradient(#10121600 0%,#101216f2 100%);justify-content:space-between;align-items:flex-end;padding-top:20px;display:flex}.module-selector{background:#1a1d24e6;border:1px solid #2b303a;gap:10px;padding:10px;display:flex}.module-btn{color:#e5e7eb;cursor:pointer;background:#2b303a;border:1px solid #4b5563;flex-direction:column;align-items:center;min-width:110px;padding:8px 14px;font-family:inherit;transition:all .15s;display:flex}.module-btn:hover{background:#373e4b;border-color:#f50}.module-btn.active{color:#101216;background:#f50;border-color:#f50;font-weight:700;box-shadow:0 0 12px #f509}.module-btn .key{opacity:.8;border:1px solid;border-radius:2px;margin-bottom:4px;padding:1px 4px;font-size:10px}.module-btn .name{text-transform:uppercase;letter-spacing:1px;font-size:12px}.module-btn .cost{margin-top:2px;font-size:11px}.action-panel{flex-direction:column;align-items:flex-end;gap:8px;display:flex}.btn-extract{color:#101216;letter-spacing:2px;cursor:pointer;text-transform:uppercase;background:#f50;border:2px solid #f50;padding:14px 28px;font-family:Teko,sans-serif;font-size:26px;transition:all .2s;box-shadow:0 0 15px #ff550080}.btn-extract:hover{background:#ffa066;transform:translateY(-2px);box-shadow:0 0 25px #f50c}.controls-hint{color:#9ca3af;letter-spacing:1px;background:#101216cc;border:1px solid #2b303a;padding:4px 8px;font-size:11px}.screen-overlay{z-index:100;background:#101216f0;flex-direction:column;justify-content:center;align-items:center;width:100%;height:100%;padding:20px;display:flex;position:absolute;top:0;left:0}.modal-box{text-align:center;background:#1a1e24;border:2px solid #2b303a;border-top:6px solid #f50;width:100%;max-width:620px;padding:40px;box-shadow:0 20px 50px #000c}.modal-title{color:#f50;letter-spacing:4px;text-transform:uppercase;margin-bottom:8px;font-family:Teko,sans-serif;font-size:54px}.modal-sub{color:#9ca3af;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px;font-size:13px}.modal-content{color:#d1d5db;text-align:left;background:#101216;border:1px solid #2b303a;margin-bottom:30px;padding:16px;font-size:14px;line-height:1.6}.modal-btn{color:#101216;letter-spacing:2px;cursor:pointer;text-transform:uppercase;background:#f50;border:none;padding:14px 36px;font-family:Teko,sans-serif;font-size:28px;transition:all .2s}.modal-btn:hover{background:#ffa066;box-shadow:0 0 20px #ff5500b3}.summary-stats{justify-content:space-around;margin:20px 0;display:flex}.summary-item{flex-direction:column;align-items:center;display:flex}.summary-item .num{color:#f50;font-size:28px;font-weight:700}.summary-item .lbl{color:#9ca3af;text-transform:uppercase;font-size:11px}</style>
-  <script type="module" crossorigin src="./assets/index-BSHES5D9.js"></script>
+  <style>*{box-sizing:border-box;-webkit-user-select:none;user-select:none;touch-action:manipulation;margin:0;padding:0}body,html{color:#e5e7eb;touch-action:none;background-color:#101216;width:100%;height:100%;font-family:Share Tech Mono,monospace;overflow:hidden}#canvas-container{z-index:1;touch-action:none;width:100%;height:100%;position:absolute;top:0;left:0}canvas{touch-action:none}#ui-layer{z-index:10;pointer-events:none;flex-direction:column;justify-content:space-between;width:100%;height:100%;padding:12px;display:flex;position:absolute;top:0;left:0}.interactive{pointer-events:auto}.header-bar{background:linear-gradient(#101216f2 0%,#10121600 100%);border-bottom:2px solid #2b303a;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px;padding-bottom:8px;display:flex}.brand{flex-direction:column;display:flex}.brand-title{letter-spacing:2px;color:#f50;text-transform:uppercase;text-shadow:0 0 10px #f506;font-family:Teko,sans-serif;font-size:28px;line-height:1}.brand-sub{letter-spacing:1.5px;color:#9ca3af;text-transform:uppercase;font-size:9px}.stats-group{flex-wrap:wrap;gap:8px;display:flex}.stat-card{background:#2b303abf;border:1px solid #3d4452;border-left:3px solid #f50;flex-direction:column;min-width:75px;padding:4px 8px;display:flex}.stat-label{text-transform:uppercase;letter-spacing:1px;color:#9ca3af;font-size:8px}.stat-val{color:#e5e7eb;font-size:15px;font-weight:700}.stat-val.highlight{color:#f50;text-shadow:0 0 8px #f506}#warning-banner{color:#f50;letter-spacing:2px;text-transform:uppercase;text-align:center;z-index:20;background:#ff55002e;border:2px solid #f50;padding:6px 14px;font-size:12px;font-weight:700;animation:1s infinite alternate pulseAlert;display:none;position:absolute;top:75px;left:50%;transform:translate(-50%);box-shadow:0 0 15px #f506}@keyframes pulseAlert{0%{opacity:.6;transform:translate(-50%)scale(.98)}to{opacity:1;transform:translate(-50%)scale(1.02)}}.footer-bar{background:linear-gradient(#10121600 0%,#101216f2 100%);flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px;padding-top:10px;display:flex}.controls-container{flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;width:100%;display:flex}.module-selector{background:#1a1d24f2;border:1px solid #2b303a;gap:6px;max-width:100%;padding:6px;display:flex;overflow-x:auto}.module-btn{color:#e5e7eb;cursor:pointer;background:#2b303a;border:1px solid #4b5563;flex-direction:column;align-items:center;min-width:72px;padding:6px 10px;font-family:inherit;transition:all .15s;display:flex}.module-btn:hover,.module-btn:active{background:#373e4b;border-color:#f50}.module-btn.active{color:#101216;background:#f50;border-color:#f50;font-weight:700;box-shadow:0 0 10px #f509}.module-btn .key{opacity:.8;border:1px solid;border-radius:2px;margin-bottom:2px;padding:1px 3px;font-size:8px}.module-btn .name{text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;font-size:10px}.module-btn .cost{white-space:nowrap;margin-top:2px;font-size:9px}.action-panel{flex-wrap:wrap;align-items:center;gap:6px;display:flex}.action-btn{color:#e5e7eb;letter-spacing:1px;cursor:pointer;text-transform:uppercase;background:#1e222a;border:1px solid #4b5563;align-items:center;gap:4px;height:44px;padding:8px 12px;font-family:Share Tech Mono,monospace;font-size:11px;transition:all .15s;display:flex}.action-btn:active{transform:scale(.97)}.action-btn.active-dismantle{color:#fff;background:#dc2626;border-color:#ef4444;font-weight:700;box-shadow:0 0 12px #ef444499}.btn-extract{color:#101216;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase;background:#f50;border:1px solid #f50;justify-content:center;align-items:center;height:44px;padding:6px 16px;font-family:Teko,sans-serif;font-size:20px;transition:all .15s;display:flex;box-shadow:0 0 12px #ff550080}.btn-extract:hover,.btn-extract:active{background:#ffa066}.screen-overlay{z-index:100;background:#101216f0;flex-direction:column;justify-content:center;align-items:center;width:100%;height:100%;padding:16px;display:flex;position:absolute;top:0;left:0}.modal-box{text-align:center;background:#1a1e24;border:2px solid #2b303a;border-top:5px solid #f50;width:100%;max-width:540px;max-height:92vh;padding:24px;overflow-y:auto;box-shadow:0 20px 50px #000c}.modal-title{color:#f50;letter-spacing:3px;text-transform:uppercase;margin-bottom:4px;font-family:Teko,sans-serif;font-size:42px;line-height:1}.modal-sub{color:#9ca3af;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px;font-size:11px}.modal-content{color:#d1d5db;text-align:left;background:#101216;border:1px solid #2b303a;margin-bottom:20px;padding:12px;font-size:12px;line-height:1.5}.modal-btn{color:#101216;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase;background:#f50;border:none;padding:12px 28px;font-family:Teko,sans-serif;font-size:24px;transition:all .2s}.modal-btn:hover{background:#ffa066;box-shadow:0 0 20px #ff5500b3}.summary-stats{justify-content:space-around;margin:16px 0;display:flex}.summary-item{flex-direction:column;align-items:center;display:flex}.summary-item .num{color:#f50;font-size:24px;font-weight:700}.summary-item .lbl{color:#9ca3af;text-transform:uppercase;font-size:10px}@media (width<=640px){.header-bar{padding-bottom:4px}.brand-title{font-size:22px}.brand-sub{display:none}.stat-card{min-width:60px;padding:2px 6px}.stat-val{font-size:13px}.module-btn{min-width:58px;padding:4px 6px}.module-btn .name{font-size:9px}.module-btn .cost{font-size:8px}.action-btn{height:38px;padding:6px 8px;font-size:10px}.btn-extract{height:38px;padding:4px 10px;font-size:16px}}</style>
+  <script type="module" crossorigin src="./assets/index-Cw5kDkCN.js"></script>
 </head>
 <body>
   <div id="canvas-container"></div>
@@ -22,53 +22,62 @@
       </div>
       <div class="stats-group">
         <div class="stat-card">
-          <span class="stat-label">SCRAP (SC)</span>
+          <span class="stat-label">SCRAP</span>
           <span id="ui-scrap" class="stat-val highlight">100</span>
         </div>
         <div class="stat-card">
-          <span class="stat-label">TIME REMAINING</span>
+          <span class="stat-label">TIME</span>
           <span id="ui-timer" class="stat-val">90s</span>
         </div>
         <div class="stat-card">
-          <span class="stat-label">BANKED SCORE</span>
+          <span class="stat-label">SCORE</span>
           <span id="ui-score" class="stat-val">$0</span>
         </div>
         <div class="stat-card">
-          <span class="stat-label">SECTOR QUOTA</span>
+          <span class="stat-label">QUOTA</span>
           <span class="stat-val">$250</span>
         </div>
       </div>
     </div>
 
-    <div id="warning-banner">⚠️ SECTOR OVERLOAD INCOMING: 25S TO TOTAL EXTRACTION LOCKOUT ⚠️</div>
+    <div id="warning-banner">⚠️ SECTOR OVERLOAD INCOMING: 25S TO LOCKOUT ⚠️</div>
 
     <div class="footer-bar">
-      <div class="module-selector interactive">
-        <button class="module-btn active" data-mod="1">
-          <span class="key">[1]</span>
-          <span class="name">STD BELT</span>
-          <span class="cost">5 SC</span>
-        </button>
-        <button class="module-btn" data-mod="2">
-          <span class="key">[2]</span>
-          <span class="name">INDUCTION STRIP</span>
-          <span class="cost">15 SC (+25H)</span>
-        </button>
-        <button class="module-btn" data-mod="3">
-          <span class="key">[3]</span>
-          <span class="name">THERMAL SORTER</span>
-          <span class="cost">25 SC (>=50H:2x)</span>
-        </button>
-        <button class="module-btn" data-mod="4">
-          <span class="key">[4]</span>
-          <span class="name">CRYO SHUTTER</span>
-          <span class="cost">20 SC (-30H)</span>
-        </button>
-      </div>
+      <div class="controls-container">
+        <!-- Module Selector -->
+        <div class="module-selector interactive">
+          <button class="module-btn active" data-mod="1">
+            <span class="key">[1]</span>
+            <span class="name">BELT</span>
+            <span class="cost">5 SC</span>
+          </button>
+          <button class="module-btn" data-mod="2">
+            <span class="key">[2]</span>
+            <span class="name">INDUCT</span>
+            <span class="cost">15 SC</span>
+          </button>
+          <button class="module-btn" data-mod="3">
+            <span class="key">[3]</span>
+            <span class="name">SORTER</span>
+            <span class="cost">25 SC</span>
+          </button>
+          <button class="module-btn" data-mod="4">
+            <span class="key">[4]</span>
+            <span class="name">CRYO</span>
+            <span class="cost">20 SC</span>
+          </button>
+        </div>
 
-      <div class="action-panel interactive">
-        <div class="controls-hint">R: ROTATE BELT DIRECTION &nbsp;|&nbsp; RIGHT-CLICK: SELL TILE &nbsp;|&nbsp; LEFT-CLICK: PLACE</div>
-        <button id="btn-extract-now" class="btn-extract">EXTRACT NOW [SPACE]</button>
+        <!-- Touch Action Bar (Rotate, Dismantle, Extract) -->
+        <div class="action-panel interactive">
+          <button id="btn-rotate" class="action-btn" title="Rotate belt direction (R)">
+            <span>↻ ROTATE (R)</span>
+          </button>
+          <button id="btn-dismantle" class="action-btn" title="Toggle dismantle mode">
+            <span>✂ DISMANTLE</span>
+          </button>
+          <button id="btn-extract-now" class="btn-extract">EXTRACT</button>
+        </div>
       </div>
     </div>
   </div>
@@ -80,12 +89,15 @@
       <div class="modal-sub">SECTOR 7G EXTRACTION PROTOCOL</div>
       <div class="modal-content">
         <p><strong>MISSION:</strong> Construct an automated conveyor loop across the Brutalist rig to route raw ore into the Extraction Lift.</p><br>
-        <p><strong>MECHANICS:</strong></p>
-        <p>• Raw Ore drops at Spawner ($10, 0 Heat).</p>
-        <p>• <strong>Induction Strips</strong> speed items up but inject +25 Heat.</p>
-        <p>• <strong>Thermal Sorters</strong> split hot items (Heat &ge; 50) to the Gold Lane for 2x value.</p>
-        <p>• <strong>Cryo Shutters</strong> cool ore (-30 Heat) before items reach 100 Heat and explode!</p>
-        <p>• Target Quota is <strong>$250</strong> before the 90s countdown expires.</p>
+        <p><strong>TOUCH & DESKTOP CONTROLS:</strong></p>
+        <p>• <strong>Tap Tile:</strong> Place or reorient module.</p>
+        <p>• <strong>Rotate Button (or R):</strong> Turn placement direction.</p>
+        <p>• <strong>Dismantle Button (or Right-Click):</strong> Remove tile & refund 80% SC.</p>
+        <p>• <strong>Extract Button (or Space):</strong> Bank score safely.</p><br>
+        <p><strong>SYSTEM MECHANICS:</strong></p>
+        <p>• Induction Strips: +25 Heat & 2x speed.</p>
+        <p>• Sorter: diverts Heat &ge; 50 items for 2x Gold value.</p>
+        <p>• Cryo Shutter: -30 Heat cooling before 100 Heat detonation!</p>
       </div>
       <button id="btn-start" class="modal-btn">INITIALIZE RIG RUN</button>
     </div>
@@ -110,10 +122,10 @@
           <span class="lbl">Heat Detonations</span>
         </div>
       </div>
-      <div style="display: flex; gap: 12px; justify-content: center; margin-bottom: 20px;">
+      <div style="display: flex; gap: 12px; justify-content: center; margin-bottom: 16px;">
         <button id="btn-restart" class="modal-btn" style="flex: 1;">REDEPLOY SECTOR</button>
       </div>
-      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #2b303a; pt: 12px; margin-top: 12px; font-size: 11px; color: #9ca3af; font-family: monospace;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #2b303a; padding-top: 10px; font-size: 11px; color: #9ca3af; font-family: monospace;">
         <a href="../../" style="color: #9ca3af; text-decoration: none; display: flex; align-items: center; gap: 4px;" onmouseover="this.style.color='#e5e7eb'" onmouseout="this.style.color='#9ca3af'">
           ← EGB STUDIO
         </a>
