@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TINY HAUL - Sector 7G Extraction Rig</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Teko:wght@600;700&display=swap" rel="stylesheet">
+  <style>*{box-sizing:border-box;-webkit-user-select:none;user-select:none;margin:0;padding:0}body,html{color:#e5e7eb;background-color:#101216;width:100%;height:100%;font-family:Share Tech Mono,monospace;overflow:hidden}#canvas-container{z-index:1;width:100%;height:100%;position:absolute;top:0;left:0}#ui-layer{z-index:10;pointer-events:none;flex-direction:column;justify-content:space-between;width:100%;height:100%;padding:20px;display:flex;position:absolute;top:0;left:0}.interactive{pointer-events:auto}.header-bar{background:linear-gradient(#101216f2 0%,#10121600 100%);border-bottom:2px solid #2b303a;justify-content:space-between;align-items:flex-start;padding-bottom:12px;display:flex}.brand{flex-direction:column;display:flex}.brand-title{letter-spacing:3px;color:#f50;text-transform:uppercase;text-shadow:0 0 10px #f506;font-family:Teko,sans-serif;font-size:38px;line-height:1}.brand-sub{letter-spacing:2px;color:#9ca3af;text-transform:uppercase;font-size:11px}.stats-group{gap:24px;display:flex}.stat-card{background:#2b303ab3;border:1px solid #3d4452;border-left:4px solid #f50;flex-direction:column;min-width:120px;padding:6px 14px;display:flex}.stat-label{text-transform:uppercase;letter-spacing:1.5px;color:#9ca3af;font-size:10px}.stat-val{color:#e5e7eb;font-size:20px;font-weight:700}.stat-val.highlight{color:#f50;text-shadow:0 0 8px #f506}#warning-banner{color:#f50;letter-spacing:3px;text-transform:uppercase;background:#ff550026;border:2px solid #f50;padding:10px 24px;font-size:16px;font-weight:700;animation:1s infinite alternate pulseAlert;display:none;position:absolute;top:90px;left:50%;transform:translate(-50%);box-shadow:0 0 20px #f506}@keyframes pulseAlert{0%{opacity:.6;transform:translate(-50%)scale(.98)}to{opacity:1;transform:translate(-50%)scale(1.02)}}.footer-bar{background:linear-gradient(#10121600 0%,#101216f2 100%);justify-content:space-between;align-items:flex-end;padding-top:20px;display:flex}.module-selector{background:#1a1d24e6;border:1px solid #2b303a;gap:10px;padding:10px;display:flex}.module-btn{color:#e5e7eb;cursor:pointer;background:#2b303a;border:1px solid #4b5563;flex-direction:column;align-items:center;min-width:110px;padding:8px 14px;font-family:inherit;transition:all .15s;display:flex}.module-btn:hover{background:#373e4b;border-color:#f50}.module-btn.active{color:#101216;background:#f50;border-color:#f50;font-weight:700;box-shadow:0 0 12px #f509}.module-btn .key{opacity:.8;border:1px solid;border-radius:2px;margin-bottom:4px;padding:1px 4px;font-size:10px}.module-btn .name{text-transform:uppercase;letter-spacing:1px;font-size:12px}.module-btn .cost{margin-top:2px;font-size:11px}.action-panel{flex-direction:column;align-items:flex-end;gap:8px;display:flex}.btn-extract{color:#101216;letter-spacing:2px;cursor:pointer;text-transform:uppercase;background:#f50;border:2px solid #f50;padding:14px 28px;font-family:Teko,sans-serif;font-size:26px;transition:all .2s;box-shadow:0 0 15px #ff550080}.btn-extract:hover{background:#ffa066;transform:translateY(-2px);box-shadow:0 0 25px #f50c}.controls-hint{color:#9ca3af;letter-spacing:1px;background:#101216cc;border:1px solid #2b303a;padding:4px 8px;font-size:11px}.screen-overlay{z-index:100;background:#101216f0;flex-direction:column;justify-content:center;align-items:center;width:100%;height:100%;padding:20px;display:flex;position:absolute;top:0;left:0}.modal-box{text-align:center;background:#1a1e24;border:2px solid #2b303a;border-top:6px solid #f50;width:100%;max-width:620px;padding:40px;box-shadow:0 20px 50px #000c}.modal-title{color:#f50;letter-spacing:4px;text-transform:uppercase;margin-bottom:8px;font-family:Teko,sans-serif;font-size:54px}.modal-sub{color:#9ca3af;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px;font-size:13px}.modal-content{color:#d1d5db;text-align:left;background:#101216;border:1px solid #2b303a;margin-bottom:30px;padding:16px;font-size:14px;line-height:1.6}.modal-btn{color:#101216;letter-spacing:2px;cursor:pointer;text-transform:uppercase;background:#f50;border:none;padding:14px 36px;font-family:Teko,sans-serif;font-size:28px;transition:all .2s}.modal-btn:hover{background:#ffa066;box-shadow:0 0 20px #ff5500b3}.summary-stats{justify-content:space-around;margin:20px 0;display:flex}.summary-item{flex-direction:column;align-items:center;display:flex}.summary-item .num{color:#f50;font-size:28px;font-weight:700}.summary-item .lbl{color:#9ca3af;text-transform:uppercase;font-size:11px}</style>
+  <script type="module" crossorigin src="./assets/index-BSHES5D9.js"></script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <!-- HUD -->
+  <div id="ui-layer">
+    <div class="header-bar">
+      <div class="brand">
+        <div class="brand-title">TINY HAUL // SECTOR 7G</div>
+        <div class="brand-sub">AUTOMATED BRUTALIST EXTRACTION RIG</div>
+      </div>
+      <div class="stats-group">
+        <div class="stat-card">
+          <span class="stat-label">SCRAP (SC)</span>
+          <span id="ui-scrap" class="stat-val highlight">100</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">TIME REMAINING</span>
+          <span id="ui-timer" class="stat-val">90s</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">BANKED SCORE</span>
+          <span id="ui-score" class="stat-val">$0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">SECTOR QUOTA</span>
+          <span class="stat-val">$250</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="warning-banner">⚠️ SECTOR OVERLOAD INCOMING: 25S TO TOTAL EXTRACTION LOCKOUT ⚠️</div>
+
+    <div class="footer-bar">
+      <div class="module-selector interactive">
+        <button class="module-btn active" data-mod="1">
+          <span class="key">[1]</span>
+          <span class="name">STD BELT</span>
+          <span class="cost">5 SC</span>
+        </button>
+        <button class="module-btn" data-mod="2">
+          <span class="key">[2]</span>
+          <span class="name">INDUCTION STRIP</span>
+          <span class="cost">15 SC (+25H)</span>
+        </button>
+        <button class="module-btn" data-mod="3">
+          <span class="key">[3]</span>
+          <span class="name">THERMAL SORTER</span>
+          <span class="cost">25 SC (>=50H:2x)</span>
+        </button>
+        <button class="module-btn" data-mod="4">
+          <span class="key">[4]</span>
+          <span class="name">CRYO SHUTTER</span>
+          <span class="cost">20 SC (-30H)</span>
+        </button>
+      </div>
+
+      <div class="action-panel interactive">
+        <div class="controls-hint">R: ROTATE BELT DIRECTION &nbsp;|&nbsp; RIGHT-CLICK: SELL TILE &nbsp;|&nbsp; LEFT-CLICK: PLACE</div>
+        <button id="btn-extract-now" class="btn-extract">EXTRACT NOW [SPACE]</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TITLE SCREEN -->
+  <div id="title-screen" class="screen-overlay">
+    <div class="modal-box">
+      <div class="modal-title">TINY HAUL</div>
+      <div class="modal-sub">SECTOR 7G EXTRACTION PROTOCOL</div>
+      <div class="modal-content">
+        <p><strong>MISSION:</strong> Construct an automated conveyor loop across the Brutalist rig to route raw ore into the Extraction Lift.</p><br>
+        <p><strong>MECHANICS:</strong></p>
+        <p>• Raw Ore drops at Spawner ($10, 0 Heat).</p>
+        <p>• <strong>Induction Strips</strong> speed items up but inject +25 Heat.</p>
+        <p>• <strong>Thermal Sorters</strong> split hot items (Heat &ge; 50) to the Gold Lane for 2x value.</p>
+        <p>• <strong>Cryo Shutters</strong> cool ore (-30 Heat) before items reach 100 Heat and explode!</p>
+        <p>• Target Quota is <strong>$250</strong> before the 90s countdown expires.</p>
+      </div>
+      <button id="btn-start" class="modal-btn">INITIALIZE RIG RUN</button>
+    </div>
+  </div>
+
+  <!-- SUMMARY SCREEN -->
+  <div id="summary-screen" class="screen-overlay" style="display: none;">
+    <div class="modal-box">
+      <div id="summary-status" class="modal-title">SECTOR SECURED</div>
+      <div id="summary-msg" class="modal-sub">CARGO SAFELY BANKED</div>
+      <div class="summary-stats">
+        <div class="summary-item">
+          <span id="sum-score" class="num">$0</span>
+          <span class="lbl">Total Banked</span>
+        </div>
+        <div class="summary-item">
+          <span id="sum-items" class="num">0</span>
+          <span class="lbl">Cubes Extracted</span>
+        </div>
+        <div class="summary-item">
+          <span id="sum-jams" class="num">0</span>
+          <span class="lbl">Heat Detonations</span>
+        </div>
+      </div>
+      <div style="display: flex; gap: 12px; justify-content: center; margin-bottom: 20px;">
+        <button id="btn-restart" class="modal-btn" style="flex: 1;">REDEPLOY SECTOR</button>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #2b303a; pt: 12px; margin-top: 12px; font-size: 11px; color: #9ca3af; font-family: monospace;">
+        <a href="../../" style="color: #9ca3af; text-decoration: none; display: flex; align-items: center; gap: 4px;" onmouseover="this.style.color='#e5e7eb'" onmouseout="this.style.color='#9ca3af'">
+          ← EGB STUDIO
+        </a>
+        <div id="feedback-widget" style="display: flex; align-items: center; gap: 8px;">
+          <span>FUN?</span>
+          <button id="fb-yes" style="background: #2b303a; border: 1px solid #4b5563; color: #e5e7eb; padding: 2px 8px; cursor: pointer; font-family: monospace; font-size: 10px;" onclick="localStorage.setItem('tiny_haul_fun', 'yes'); this.style.borderColor='#22c55e'; document.getElementById('fb-no').style.opacity='0.4';">YES</button>
+          <button id="fb-no" style="background: #2b303a; border: 1px solid #4b5563; color: #e5e7eb; padding: 2px 8px; cursor: pointer; font-family: monospace; font-size: 10px;" onclick="localStorage.setItem('tiny_haul_fun', 'no'); this.style.borderColor='#ef4444'; document.getElementById('fb-yes').style.opacity='0.4';">NO</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
