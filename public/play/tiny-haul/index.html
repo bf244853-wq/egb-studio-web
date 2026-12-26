@@ -125,10 +125,16 @@
       <div style="display: flex; gap: 12px; justify-content: center; margin-bottom: 16px;">
         <button id="btn-restart" class="modal-btn" style="flex: 1;">REDEPLOY SECTOR</button>
       </div>
-      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #2b303a; padding-top: 10px; font-size: 11px; color: #9ca3af; font-family: monospace;">
-        <a href="../../" style="color: #9ca3af; text-decoration: none; display: flex; align-items: center; gap: 4px;" onmouseover="this.style.color='#e5e7eb'" onmouseout="this.style.color='#9ca3af'">
-          ← EGB STUDIO
-        </a>
+      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #2b303a; padding-top: 10px; font-size: 11px; color: #9ca3af; font-family: monospace; flex-wrap: wrap; gap: 8px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <a href="../../" style="color: #9ca3af; text-decoration: none; display: flex; align-items: center; gap: 4px;" onmouseover="this.style.color='#e5e7eb'" onmouseout="this.style.color='#9ca3af'">
+            ← EGB STUDIO
+          </a>
+          <span style="color: #4b5563;">|</span>
+          <a href="https://discord.gg/Uvb9HUJzcx" target="_blank" rel="noreferrer" style="color: #ff5500; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">
+            JOIN DISCORD
+          </a>
+        </div>
         <div id="feedback-widget" style="display: flex; align-items: center; gap: 8px;">
           <span>FUN?</span>
           <button id="fb-yes" style="background: #2b303a; border: 1px solid #4b5563; color: #e5e7eb; padding: 2px 8px; cursor: pointer; font-family: monospace; font-size: 10px;" onclick="localStorage.setItem('tiny_haul_fun', 'yes'); this.style.borderColor='#22c55e'; document.getElementById('fb-no').style.opacity='0.4';">YES</button>

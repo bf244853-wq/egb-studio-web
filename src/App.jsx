@@ -45,6 +45,15 @@ export default function App() {
           EGB STUDIO
         </span>
         <div className="flex items-center space-x-6">
+          <a
+            href="https://discord.gg/Uvb9HUJzcx"
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => playTactileClick(500)}
+            className="text-xs font-mono tracking-wider text-zinc-500 hover:text-white transition-colors"
+          >
+            DISCORD
+          </a>
           <button
             onClick={() => {
               const s = toggleAudio();
@@ -163,6 +172,24 @@ export default function App() {
       {/* Minimal Footer */}
       <footer className="border-t border-white/[0.08] px-6 sm:px-12 py-8 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-zinc-500 gap-4">
         <span>© 2026 EGB STUDIO</span>
+        <div className="flex items-center space-x-6">
+          <a
+            href="https://discord.gg/Uvb9HUJzcx"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-white transition-colors"
+          >
+            COMMUNITY DISCORD
+          </a>
+          <a
+            href="https://egbstudio.itch.io/tiny-haul"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-white transition-colors"
+          >
+            ITCH.IO
+          </a>
+        </div>
         <span className="text-zinc-600">ALL RIGHTS RESERVED</span>
       </footer>
     </div>
